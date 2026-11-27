@@ -1,0 +1,9 @@
+{
+  "id": "tammes-3d",
+  "title": "Tammes problem in 3D",
+  "instances": ["N48", "N72", "N96", "N120"],
+  "result_pattern": "results/{instance}.json",
+  "verify": "python3 verify.py {candidate} --against {best}",
+  "direction": "maximize",
+  "status": "active"
+}
